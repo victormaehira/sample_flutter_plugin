@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<DesktopID>
+    <PrivateKeyReference>signtoken-bearer-key</PrivateKeyReference>
+    <DesktopInfo>
+        <InstallationName>NBSPSISTEST</InstallationName>
+        <OperatingSystem>Windows 8</OperatingSystem>
+        <UserName>victor.maehira</UserName>
+        <DomainName>certintra.com.br</DomainName>
+    </DesktopInfo>
+    <RemoteIDInstallations>
+        <RemoteIDInstallation TargetUrl="remoteidcertisign.com.br">
+            <UserID>291739</UserID>
+            <UserName>VICTOR YUJI MAEHIRA</UserName>
+            <OrganizationID>0</OrganizationID>
+            <OrganizationName>Certisign - Varejo</OrganizationName>
+            <DesktopCode>28db78d7-252d-48f0-a613-01d7c89289c9</DesktopCode>
+            <AuthorizationMode>local</AuthorizationMode>
+            <Wallet LastModified="Thu, 16 Apr 2026 17:21:19 GMT">
+                <KeyReferences>
+                    <KeyReference>
+                        <KeyName>5fc79cc5ece66260482c639ce17fb067;CN=AC Certisign RFB
+                            G5,OU=Secretaria da Receita Federal do Brasil - RFB,O=ICP-Brasil,C=BR</KeyName>
+                        <FriendlyName>VICTOR YUJI MAEHIRA:27709797873</FriendlyName>
+                        <Certificate>
+                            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</Certificate>
+                        <KeyID>38b969da53f90382f32a827b31ee8a89870ceb59</KeyID>
+                    </KeyReference>
+                </KeyReferences>
+            </Wallet>
+        </RemoteIDInstallation>
+    </RemoteIDInstallations>
+</DesktopID>
+
+ 

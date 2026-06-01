@@ -1,0 +1,42 @@
+# Cópia local de wallet.xml mantida manualmente como safety-net durante
+# o dev — não deve entrar em commits. Se precisar do template original,
+# `wallet.xml` ao lado já é versionado.
+assets/config/wallet_backup.xml
+
+# Arquivos de Dependência e Compilação criados pelo Dart/Flutter
+.dart_tool/
+.packages
+build/
+.pub-cache/
+.pub/
+*.lock
+
+# Diretórios gerados para iOS, Android, Web e Desktop
+# (Descomente as linhas abaixo se não quiser versionar configurações da plataforma, embora seja recomendado)
+# ios/Flutter/App.framework
+# ios/Flutter/Flutter.framework
+# ios/Flutter/Flutter.podspec
+# ios/Flutter/Generated.xcconfig
+# ios/Pods/
+# .symlinks/
+# android/.gradle/
+# android/app/build/
+# android/app/src/main/assets/flutter_assets/
+
+# Configurações locais de IDEs e Editores
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+*.ids
+
+# Arquivos de sistema e temporários
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.bak
+*.tmp
+*.pyc
+
